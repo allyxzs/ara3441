@@ -1,0 +1,33 @@
+{
+ "n": 3441,
+ "name": "Fruit Trees Watering Calculator",
+ "function": "estimates watering for young fruit trees: litres per week, per plant and across the season",
+ "palette": "#65a30d",
+ "layout": "pilltop",
+ "port": 34410,
+ "defaults": [
+  4.0,
+  2.5,
+  8.0,
+  5.0
+ ],
+ "result": [
+  76.0,
+  9.5,
+  19.0,
+  1.36
+ ],
+ "inputs": [
+  "Plants / pots",
+  "Litres per plant per week",
+  "Weeks",
+  "Rain offset (%)"
+ ],
+ "outputs": [
+  "Total litres",
+  "Litres per week",
+  "Litres per plant (season)",
+  "Average litres per day"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"42\" r=\"30\" fill=\"#65a30d\" opacity=\".9\"/><path d=\"M60 66 V106 M60 84 L40 68 M60 78 L82 62\" stroke=\"#65a30d\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
